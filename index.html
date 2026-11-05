@@ -901,6 +901,16 @@
                     <span class="nav-badge badge-struct">구조</span>
                 </li>
 
+                <!-- TAB 1-1: KDS ANCHOR BOLT DESIGN REVIEW PROGRAM (INPUT HELPER) -->
+                <!-- 설명: KDS 설계기준(KDS 41 12 00 / 41 17 00 / 14 20 54) 정착부 Anchor Bolt 설계 검토 및 입력도우미 통합 탭 추가 -->
+                <li class="nav-item" onclick="switchTab('kds-anchor-bolt', this, './KDS 설계기준 정착부 Anchor Bolt 설계 검토 Program_입력도우미.html')">
+                    <div class="nav-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><circle cx="15.5" cy="8.5" r="1.5"></circle><circle cx="8.5" cy="15.5" r="1.5"></circle><circle cx="15.5" cy="15.5" r="1.5"></circle></svg>
+                    </div>
+                    <span>KDS 정착부 Anchor Bolt</span>
+                    <span class="nav-badge badge-struct">구조</span>
+                </li>
+
                 <!-- TAB 2: TANK FOUNDATION -->
                 <li class="nav-item" onclick="switchTab('tank-loading', this, './Foundation Loading Data for Storage Tank-3.html')">
                     <div class="nav-icon">
@@ -1101,10 +1111,10 @@
                 <!-- Welcome Billboard banner -->
                 <div class="welcome-card">
                     <span class="welcome-badge">Plant Engineering Portal Suite</span>
-                    <!-- 설명: 총 도구 수 19종에서 20종으로 업데이트 -->
-                    <h3>20종 엔지니어링 설계 자동화 툴 및 업무 협업 플랫폼 통합</h3>
+                    <!-- 설명: 총 도구 수 20종에서 21종으로 업데이트 -->
+                    <h3>21종 엔지니어링 설계 자동화 툴 및 업무 협업 플랫폼 통합</h3>
                     <p class="desc">
-                        본 포털 시스템은 구조 설계, 플랜트 기기 기초 하중 검토, HVAC 발열 산정, 동결방지 배관 설계, 폭발 위험 분석, 방유제 용량 및 이격거리 검토(KOSHA C-C-88-2026), Tank 열손실 및 결로 평가, 산업용 덕트 및 배관 압력손실 계산(Crane TP-410 / KDS 31 25 00) 등 실무 핵심 연산 10가지와 
+                        본 포털 시스템은 구조 설계(KDS 정착부 Anchor Bolt 설계 검토 및 입력도우미 포함), 플랜트 기기 기초 하중 검토, HVAC 발열 산정, 동결방지 배관 설계, 폭발 위험 분석, 방유제 용량 및 이격거리 검토(KOSHA C-C-88-2026), Tank 열손실 및 결로 평가, 산업용 덕트 및 배관 압력손실 계산(Crane TP-410 / KDS 31 25 00) 등 실무 핵심 연산 11가지와 
                         Streamlit 기반의 설계 자동화, FFS 수명 평가, 일정/SOP 도구 4가지, PPT 원본 서식 유지 통합 프로그램, 폐수발생량 및 Sump Pit/Pump 계산서, Project L&L Knowledge 지식 플랫폼, 
                         그리고 주간회의 시스템(Workload) 및 EMKO 3-Way Cross Check 품질 검증 시스템을 하나의 직관적인 탭 환경에 통합하여 설계 신뢰성을 극대화하고 업무 처리를 표준화합니다.
                     </p>
@@ -1116,7 +1126,7 @@
                             </div>
                             <div class="stat-info">
                                 <span class="stat-label">활성 라이브러리</span>
-                                <span class="stat-value">20종 도구</span>
+                                <span class="stat-value">21종 도구</span>
                             </div>
                         </div>
                         <div class="stat-card">
@@ -1152,6 +1162,23 @@
 
                     <div class="featured-grid">
                         
+                        <!-- CARD 0-0: KDS ANCHOR BOLT DESIGN REVIEW PROGRAM (NEW HIGHLIGHTED) -->
+                        <!-- 설명: 신규 추가된 KDS 설계기준 정착부 Anchor Bolt 설계 검토 Program(입력도우미 포함) 최상위 하이라이트 카드 -->
+                        <div class="featured-card highlight" onclick="switchTab('kds-anchor-bolt', document.querySelector('[onclick*=\'kds-anchor-bolt\']'), './KDS 설계기준 정착부 Anchor Bolt 설계 검토 Program_입력도우미.html')" style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.16) 0%, rgba(15, 23, 42, 0.6) 100%); border-color: rgba(59, 130, 246, 0.45);">
+                            <div class="featured-badge-row">
+                                <span class="badge-new" style="background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);">NEW V1.0</span>
+                                <span class="nav-badge badge-struct">KDS 14 20 54 / 41 17 00</span>
+                            </div>
+                            <div class="featured-card-title">KDS 정착부 Anchor Bolt 설계 검토 (입력도우미)</div>
+                            <div class="featured-card-desc">
+                                KDS 41 12 00(풍하중), KDS 41 17 00(지진하중), KDS 14 20 54(콘크리트용 앵커) 기준 정착부 및 Base Plate·Rib 통합 설계 검토 프로그램. 대화형 입력도우미 및 실시간 2D 도면 포함.
+                            </div>
+                            <div class="featured-card-footer">
+                                <span>바로 실행하기</span>
+                                <span style="color: #93c5fd;">실행 ➔</span>
+                            </div>
+                        </div>
+
                         <!-- CARD 0: PRESSURE DROP CALCULATOR (NEW PRO FEATURED) -->
                         <!-- 설명: 신규 추가된 덕트 및 압력배관 압력손실 계산서 최상위 하이라이트 카드 -->
                         <div class="featured-card highlight" onclick="switchTab('pressure-drop', document.querySelector('[onclick*=\'pressure-drop\']'), 'https://kimjuno77-cell.github.io/pressure-drop-calculator/')" style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.15) 0%, rgba(15, 23, 42, 0.6) 100%); border-color: rgba(99, 102, 241, 0.4);">
@@ -1231,6 +1258,18 @@
                         </h4>
                         
                         <div class="notice-list">
+                            <!-- 설명: KDS 설계기준 정착부 Anchor Bolt 설계 검토 Program(입력도우미) 신규 연동 공지 등록 -->
+                            <div class="notice-item">
+                                <div class="notice-meta">
+                                    <span class="notice-badge version" style="background: rgba(59, 130, 246, 0.15); color: #93c5fd;">System Update</span>
+                                    <span class="notice-date">2026-11-05</span>
+                                </div>
+                                <div class="notice-title">KDS 설계기준 정착부 Anchor Bolt 설계 검토 Program (입력도우미) 신규 추가</div>
+                                <div class="notice-desc">
+                                    KDS 41 12 00(풍하중), KDS 41 17 00(내진설계), KDS 14 20 54(콘크리트용 앵커 설계기준)를 통합 반영하여 다양한 설비 설치 형식(Pump, AFCU, Vaporizer, Safety Shower, 전기 Panel)의 앵커 정착부 및 Base Plate/Rib를 정밀 검토하고, 초보자도 쉽게 사용할 수 있는 단계별 시각적 입력도우미가 탑재된 프로그램이 신규 연동되었습니다.
+                                </div>
+                            </div>
+
                             <!-- 설명: 산업용 덕트 및 압력배관 계산서 신규 연동 공지 등록 -->
                             <div class="notice-item">
                                 <div class="notice-meta">
